@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Pop Dolce · Cheesecakes y alfajores</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#inicio">Happy Pop</a>
+    <nav>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#regalos">Regalos</a>
+      <a href="#encargo">Por encargo</a>
+      <a href="#pedido">Cómo pedir</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn solido" href="https://wa.me/51986647433" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Un poquito de dulce, mucha alegría</p>
+        <h1>La felicidad se sirve de postre.</h1>
+        <p class="sub">Cheesecakes, alfajores y pequeños antojos para regalar, compartir o quedártelos todos.</p>
+        <div class="acciones">
+          <a class="btn solido" href="#catalogo">Explorar el catálogo ↗</a>
+          <a class="btn borde" href="https://wa.me/51986647433" target="_blank" rel="noopener">Hablemos de tu pedido ↗</a>
+        </div>
+        <small>Precios en soles peruanos · Consulta disponibilidad</small>
+      </div>
+      <div class="hero-img">
+        <img onerror="this.style.display='none'" class="principal" src="img/cheesecake-de-maracuya-en-vaso-happy-cup.jpg" alt="Cheesecake de maracuyá en vaso Happy Cup">
+        <div class="sello"><span>CHEESECAKES</span><b>S/ 8.00</b><span>cada uno ♥</span></div>
+        <img onerror="this.style.display='none'" class="mini" src="img/alfajores-con-azucar-impalpable.jpg" alt="Alfajores con azúcar impalpable">
+        <p class="lema">♡ Un antojo, una sonrisa.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="cinta">PRUEBA · COMPARTE · SONRÍE</div>
+
+  <!-- CATÁLOGO -->
+  <section class="bloque" id="catalogo">
+    <div class="wrap">
+      <p class="eyebrow">El catálogo Happy Pop Dolce</p>
+      <h2>¿Qué se te antoja hoy?</h2>
+
+      <div class="cat-tabs" role="tablist">
+        <button class="tab" role="tab" aria-selected="true" data-target="p-cheese">Cheesecakes</button>
+        <button class="tab" role="tab" aria-selected="false" data-target="p-alfajores">Alfajores</button>
+        <button class="tab" role="tab" aria-selected="false" data-target="p-antojos">Más antojos</button>
+        <button class="tab" role="tab" aria-selected="false" data-target="p-regalos">Regalos</button>
+        <button class="tab" role="tab" aria-selected="false" data-target="p-encargo">Por encargo</button>
+      </div>
+
+      <!-- Cheesecakes -->
+      <div class="panel activo" id="p-cheese">
+        <div class="panel-head">
+          <h2>Seis formas de decir: ¡qué rico!</h2>
+        </div>
+        <p class="lead">Cheesecakes · Elige tu sabor favorito.</p>
+        <p class="precio" style="text-align:right;margin:-48px 0 32px;color:var(--vino)">Todos a S/ 8.00 cada uno</p>
+        <div class="grid3">
+          <article class="card"><figure><img onerror="this.style.display='none'" src="img/cheesecake-de-maracuya-en-vaso-happy-cup.jpg" alt="Cheesecake de maracuyá"></figure><h3>Maracuyá</h3></article>
+          <article class="card"><figure><img onerror="this.style.display='none'" src="img/cheesecake-de-oreo.jpg" alt="Cheesecake de Oreo"></figure><h3>Oreo</h3></article>
+          <article class="card"><figure><img onerror="this.style.display='none'" src="img/cheesecake-de-mango.jpg" alt="Cheesecake de mango"></figure><h3>Mango</h3></article>
+          <article class="card"><figure><img onerror="this.style.display='none'" src="img/cheesecake-4.jpg" alt="Cheesecake sabor 4"></figure><h3>Sabor 4</h3></article>
+          <article class="card"><figure><img onerror="this.style.display='none'" src="img/cheesecake-5.jpg" alt="Cheesecake sabor 5"></figure><h3>Sabor 5</h3></article>
+          <article class="card"><figure><img onerror="this.style.display='none'" src="img/cheesecake-6.jpg" alt="Cheesecake sabor 6"></figure><h3>Sabor 6</h3></article>
+        </div>
+      </div>
+
+      <!-- Alfajores -->
+      <div class="panel" id="p-alfajores">
+        <h2>Alfajores para compartir</h2>
+        <p class="lead" style="margin-top:12px">Consulta presentaciones y precios por WhatsApp.</p>
+        <div class="grid3">
+          <article class="card"><figure><img onerror="this.style.display='none'" src="img/alfajores-con-azucar-impalpable.jpg" alt="Alfajores"></figure><h3>Alfajores clásicos</h3></article>
+        </div>
+      </div>
+
+      <!-- Más antojos -->
+      <div class="panel" id="p-antojos">
+        <h2>Siempre hay lugar para otro antojo.</h2>
+        <p class="lead" style="margin-top:12px">Descubre los roles y la colección de postres cuchareables. Escríbenos para conocer las opciones disponibles y sus precios.</p>
+        <div class="antojos-grid">
+          <div class="item">
+            <figure><img onerror="this.style.display='none'" src="img/roles-de-canela.jpg" alt="Roles de canela"></figure>
+            <h3>Roles de canela</h3>
+            <p>Consulta la presentación disponible para tu pedido.</p>
+            <a class="link-precio" href="https://wa.me/51986647433?text=Hola%2C%20quisiera%20consultar%20el%20precio%20de%20los%20roles%20de%20canela" target="_blank" rel="noopener">Consultar precio <span class="flecha">↗</span></a>
+          </div>
+          <div class="item">
+            <figure><img onerror="this.style.display='none'" src="img/postres-cuchareables.jpg" alt="Postres cuchareables"></figure>
+            <h3>Postres cuchareables</h3>
+            <p>Nueva colección. Consulta los sabores y las presentaciones disponibles.</p>
+            <a class="link-precio" href="https://wa.me/51986647433?text=Hola%2C%20quisiera%20consultar%20los%20postres%20cuchareables" target="_blank" rel="noopener">Consultar precio <span class="flecha">↗</span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Regalos / Por encargo (atajos) -->
+      <div class="panel" id="p-regalos">
+        <h2>Regalos dulces</h2>
+        <p class="lead" style="margin-top:12px">Mira nuestra selección de regalos más abajo.</p>
+        <a class="btn solido" href="#regalos">Ver regalos ↗</a>
+      </div>
+      <div class="panel" id="p-encargo">
+        <h2>Pedidos por encargo</h2>
+        <p class="lead" style="margin-top:12px">Postres grandes para compartir en la mesa.</p>
+        <a class="btn solido" href="#encargo">Ver opciones ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGALO -->
+  <section class="regalo" id="regalos">
+    <div class="wrap">
+      <figure>
+        <img onerror="this.style.display='none'" src="img/caja-de-4-alfajores-decorados-con-flores.jpg" alt="Caja de 4 alfajores decorados con flores amarillas">
+        <figcaption>Alfajores decorados · Caja de 4</figcaption>
+      </figure>
+      <div>
+        <p class="eyebrow">Pequeños detalles, grandes sonrisas</p>
+        <h2>Dilo con flores. Y alfajores.</h2>
+        <p>Una caja de 4 alfajores decorados con flores amarillas. Un detalle dulce para esa persona que tienes en mente.</p>
+        <h3>Consultar precio</h3>
+        <p>Consulta la disponibilidad de esta presentación.</p>
+        <a class="btn solido" href="https://wa.me/51986647433?text=Hola%2C%20quisiera%20consultar%20la%20caja%20de%204%20alfajores" target="_blank" rel="noopener">Consultar este regalo ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- POR ENCARGO -->
+  <section class="encargo" id="encargo">
+    <div class="wrap">
+      <figure><img onerror="this.style.display='none'" src="img/pie-de-limon-de-20-cm.jpg" alt="Pie de limón de 20 cm"></figure>
+      <div>
+        <p class="eyebrow">Para llevar a la mesa</p>
+        <h2>Pie de limón · 20 cm</h2>
+        <p style="margin-top:16px">¿Te gustaría pedirlo para compartir? Pregúntanos por esta opción por encargo.</p>
+        <h3>Consultar disponibilidad y precio</h3>
+        <a class="btn borde" href="https://wa.me/51986647433?text=Hola%2C%20quisiera%20encargar%20un%20pie%20de%20lim%C3%B3n%20de%2020%20cm" target="_blank" rel="noopener">Consultar por encargo ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CÓMO HAGO MI PEDIDO -->
+  <section class="pedido" id="pedido">
+    <div class="wrap">
+      <p class="eyebrow">Tu próxima sonrisa empieza aquí</p>
+      <div class="pedido-top">
+        <h2>¿Cómo hago mi pedido?</h2>
+        <a class="btn solido" href="https://wa.me/51986647433" target="_blank" rel="noopener">Escribir por WhatsApp ↗</a>
+      </div>
+      <div class="pasos">
+        <div><span class="n">01</span><h3>Elige tu antojo</h3><p>Revisa el catálogo y apunta los productos, sabores y cantidades que te gustaría pedir.</p></div>
+        <div><span class="n">02</span><h3>Escríbenos</h3><p>Cuéntanos tu selección por WhatsApp al 986 647 433. Si es un regalo, menciónalo en tu mensaje.</p></div>
+        <div><span class="n">03</span><h3>Confirma los detalles</h3><p>Consulta disponibilidad, precio final y cómo coordinar tu pedido directamente con Happy Pop.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contacto" id="contacto">
+    <div class="wrap">
+      <p class="eyebrow">Sigamos compartiendo lo dulce</p>
+      <div class="contacto-top">
+        <h2>Nos vemos en Happy Pop.</h2>
+        <p>Mira nuestros postres en redes o escríbenos para resolver tus dudas.</p>
+      </div>
+      <div class="redes">
+        <a class="red" href="https://wa.me/51986647433" target="_blank" rel="noopener">
+          <div class="fila"><span>💬</span><span>↗</span></div>
+          <small>WhatsApp</small><strong>986 647 433</strong><small>Consultas y pedidos</small>
+        </a>
+        <a class="red" href="https://www.instagram.com/happypop_dolce/" target="_blank" rel="noopener">
+          <div class="fila"><span>◎</span><span>↗</span></div>
+          <small>Instagram</small><strong>@happypop_dolce</strong><small>Más dulces en nuestro perfil</small>
+        </a>
+        <a class="red" href="https://www.facebook.com/" target="_blank" rel="noopener">
+          <div class="fila"><span>f</span><span>↗</span></div>
+          <small>Facebook</small><strong>Happy pop</strong><small>También nos encuentras aquí</small>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CIERRE -->
+  <section class="cierre">
+    <div class="wrap">
+      <div>
+        <h2>Tu próximo antojo tiene nombre.</h2>
+        <p>PRUEBA · COMPARTE · SONRÍE</p>
+      </div>
+      <a class="btn claro" href="https://wa.me/51986647433" target="_blank" rel="noopener">Pedir a Happy Pop ↗</a>
+    </div>
+  </section>
+</main>
+<footer>© 2026 Happy Pop Dolce</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
